@@ -1,0 +1,5 @@
+Django
+djangorestframework
+textblob
+django-crontab
+numpy
